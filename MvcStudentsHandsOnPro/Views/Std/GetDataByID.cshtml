@@ -1,0 +1,26 @@
+﻿@model DAL.Models.Students
+
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<h2>Student Details</h2>
+
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Class</dt>
+    <dd class="col-sm-9">@Model.Class</dd>
+
+    <dt class="col-sm-3">Section</dt>
+    <dd class="col-sm-9">@Model.Section</dd>
+
+    <dt class="col-sm-3">Marks</dt>
+    <dd class="col-sm-9">@Model.marks</dd>
+</dl>
+
+<a asp-action="UpdateStudent" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+<a asp-action="GetAllStudents" class="btn btn-secondary">Back to List</a>
